@@ -1,0 +1,1 @@
+This is a task assigned by the odin project to fulfill a step in javascript lesson.
